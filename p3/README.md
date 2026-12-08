@@ -50,3 +50,11 @@ Since both results are above the required 80%, there is no need to switch to the
 The localization part of final/predict.py was tested on CPU with two different images, one showing a tomato leaf and one unrelated to plants. The tomato leaf was detected with a confidence of 99.73% and successfully cropped and resized to 224 x 224 pixels. This took around 0.25 seconds. The non-leaf image had a confidence of 82.31% and was correctly rejected since it was below the threshold of 0.85. This took around 0.31 seconds.
 
 Both tests worked as expected. The reported times do not include loading the model. The next step is to connect the localizer with the classifier and the calibration and Grad-CAM components.
+
+## Leaf Localization Examples
+
+The figure below shows six examples from the development set, including the predicted bounding boxes, confidence scores and resulting leaf crops.
+
+The examples show predictions before applying the confidence threshold of 0.85. Predictions below this threshold are rejected in the final pipeline.
+
+![Development overlays](development_overlays.png)
