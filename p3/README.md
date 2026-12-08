@@ -58,3 +58,9 @@ The figure below shows six examples from the development set, including the pred
 The examples show predictions before applying the confidence threshold of 0.85. Predictions below this threshold are rejected in the final pipeline.
 
 ![Development overlays](development_overlays.png)
+
+## Cropped Development Images for P2
+
+The ZIP file containing the 97 cropped development images and the corresponding CSV file can be accessed here:
+
+https://drive.google.com/file/d/119rOt4XlvUARdfNUn_gPTkFQa2O_fsUa/view?usp=sharing
