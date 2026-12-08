@@ -64,3 +64,14 @@ The examples show predictions before applying the confidence threshold of 0.85. 
 The ZIP file containing the 97 cropped development images and the corresponding CSV file can be accessed here:
 
 https://drive.google.com/file/d/119rOt4XlvUARdfNUn_gPTkFQa2O_fsUa/view?usp=sharing
+
+## Training and Evaluation Results
+
+The training loss over the five epochs is shown below.
+
+![Training loss](training_loss.png)
+
+Additional evaluation results are in the following files:
+
+- `localizer_dev_results.csv`: Recall and mean IoU for each of the five checkpoints.
+- `threshold_results.csv`: Evaluation results for different confidence thresholds.
